@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B2D5B">
+<meta name="robots" content="noindex">
+<title>Cara pasang Famora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+/* ====== ISI DI SINI ======
+   LINK_TEMPLATE : link berbagi Spreadsheet template (boleh link /edit biasa, otomatis diubah menjadi link salin)
+   VIDEO         : nama file video tiap langkah yang diunggah ke folder yang sama, mis. 'langkah1.mp4'. Kosong = tidak ditampilkan */
+var LINK_TEMPLATE = '';
+var VIDEO = ['', '', '', ''];
+</script>
+<style>
+:root{--navy:#0B2D5B;--fg:#0B1E3A;--muted:#55637B;--line:#D9E0EA;--bg:#F5F7FA;--teal:#00876B;--warn:#FBF0D9}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 16px/1.65 'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--fg);background:var(--bg)}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid #7CC4FF;outline-offset:2px}
+header{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:30px 20px 92px}
+.lebar{max-width:800px;margin:0 auto;position:relative;z-index:1}
+.merek{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.24em}
+.merek svg{width:28px;height:36px}
+h1{font-size:clamp(27px,5vw,38px);line-height:1.2;letter-spacing:-.015em;font-weight:700;margin:40px 0 12px;max-width:18ch;text-wrap:balance}
+header p{color:#B9D2EE;max-width:54ch}
+.ombak{position:absolute;left:0;right:0;bottom:0;width:100%;height:170px}
+main{padding:0 20px 80px}
+.siap{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-top:-52px}
+.siap h2{font-size:17px;margin-bottom:8px}
+.siap ul{padding-left:20px}.siap li{padding:3px 0}
+.langkah{list-style:none;padding:0;margin:44px 0 0}
+.langkah>li{display:grid;grid-template-columns:52px minmax(0,1fr);padding-bottom:40px;position:relative}
+.langkah>li:not(:last-child)::before{content:'';position:absolute;left:17px;top:44px;bottom:4px;width:2px;background:var(--line)}
+.no{width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;display:grid;place-items:center}
+h3{font-size:21px;line-height:1.35;font-weight:700;padding-top:2px;margin-bottom:6px}
+.langkah p{max-width:64ch}
+.langkah ol{padding-left:22px;margin-top:12px;max-width:66ch}
+.langkah ol li{padding:5px 0 5px 4px}
+.langkah ol li::marker{color:var(--muted);font-weight:600}
+.en{color:var(--muted);font-size:14px}
+.tbl{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;margin-top:16px;border-radius:12px;background:var(--navy);color:#fff;font-weight:600;text-decoration:none}
+.tbl:hover{background:#123E78}
+.tbl.mati{background:#E4E9F0;color:var(--muted);pointer-events:none}
+.kotak{background:var(--warn);border-radius:12px;padding:14px 18px;margin-top:16px;max-width:66ch}
+video{display:block;width:100%;border-radius:12px;border:1px solid var(--line);margin-top:18px;background:#000}
+.tanya{border-top:1px solid var(--line);padding-top:32px}
+.tanya h2{font-size:21px;margin-bottom:8px}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin-top:8px;max-width:66ch;color:#2B3B55}
+@media (max-width:560px){.langkah>li{grid-template-columns:44px minmax(0,1fr)}.langkah>li:not(:last-child)::before{left:15px}.no{width:32px;height:32px;font-size:15px}.tbl{width:100%}header{padding-top:24px}.ombak{height:104px}h1{margin-top:30px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><defs><linearGradient id="lgT0" gradientUnits="userSpaceOnUse" x1="8.8" y1="47.6" x2="66.9" y2="9.7"><stop offset="0" stop-color="#2A6FD0"/><stop offset="1" stop-color="#6AB8FF"/></linearGradient><linearGradient id="lgT1" gradientUnits="userSpaceOnUse" x1="51.8" y1="50.5" x2="61.9" y2="40.2"><stop offset="0" stop-color="#2CA9D0"/><stop offset="1" stop-color="#45D6D2"/></linearGradient><linearGradient id="lgT2" gradientUnits="userSpaceOnUse" x1="11.7" y1="87.4" x2="40.7" y2="44.9"><stop offset="0" stop-color="#2A72C4"/><stop offset="1" stop-color="#33E0CC"/></linearGradient><linearGradient id="lgT3" gradientUnits="userSpaceOnUse" x1="22.5" y1="89.5" x2="55.0" y2="61.3"><stop offset="0" stop-color="#19A58E"/><stop offset="1" stop-color="#5FE3AE"/></linearGradient><linearGradient id="gwA" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1E5FB0" stop-opacity=".0"/><stop offset=".45" stop-color="#1E6FC0" stop-opacity=".45"/><stop offset="1" stop-color="#00B894" stop-opacity=".55"/></linearGradient><linearGradient id="gwB" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#00B894" stop-opacity=".15"/><stop offset="1" stop-color="#3FD9B5" stop-opacity=".7"/></linearGradient></defs><symbol id="i-logo-t" viewBox="0 0 77.2 100"><path d="M70.22 5.06C69.27 4.33 70.46 5.52 63.98 7.32C57.50 9.12 37.72 14.03 31.35 15.87C24.97 17.70 27.60 17.33 25.73 18.34C23.86 19.34 22.14 20.23 20.12 21.89C18.09 23.55 15.36 26.07 13.59 28.30C11.81 30.54 10.57 32.79 9.48 35.32C8.39 37.86 7.56 41.11 7.04 43.51C6.51 45.91 6.43 47.73 6.32 49.71C6.21 51.68 5.42 55.71 6.39 55.37C7.36 55.02 10.39 49.60 12.15 47.65C13.91 45.69 15.46 44.73 16.96 43.64C18.46 42.55 19.08 42.12 21.17 41.11C23.26 40.10 24.17 39.27 29.47 37.59C34.78 35.92 48.19 32.55 52.98 31.06C57.78 29.58 56.76 29.49 58.25 28.68C59.73 27.87 60.71 27.16 61.87 26.18C63.03 25.20 64.21 24.13 65.22 22.81C66.23 21.48 67.16 20.10 67.91 18.25C68.65 16.39 69.30 13.89 69.69 11.70C70.07 9.50 71.17 5.79 70.22 5.06Z" fill="url(#lgT0)"/><circle cx="56.89" cy="45.34" r="8.02"  fill="url(#lgT1)"/><path d="M43.01 41.59C40.64 40.74 32.14 44.13 28.30 45.31C24.47 46.49 22.42 47.41 20.00 48.69C17.58 49.96 15.66 51.18 13.80 52.98C11.94 54.79 9.95 57.70 8.83 59.53C7.71 61.36 7.51 62.55 7.10 63.98C6.68 65.40 6.39 65.61 6.32 68.07C6.25 70.53 6.39 76.12 6.69 78.71C6.99 81.31 7.58 82.18 8.13 83.63C8.68 85.07 9.25 86.20 9.99 87.37C10.72 88.54 11.59 89.66 12.52 90.64C13.45 91.63 14.98 92.87 15.56 93.26C16.13 93.65 16.22 93.92 15.97 92.98C15.72 92.04 14.42 89.49 14.06 87.60C13.69 85.71 13.73 83.26 13.80 81.64C13.87 80.02 14.09 79.16 14.47 77.89C14.84 76.63 15.36 75.28 16.05 74.04C16.74 72.79 17.54 71.57 18.60 70.41C19.67 69.25 21.17 67.97 22.46 67.07C23.74 66.17 24.37 65.85 26.32 65.01C28.27 64.16 32.05 63.15 34.15 62.01C36.25 60.86 37.81 59.26 38.93 58.13C40.04 56.99 40.23 56.49 40.84 55.20C41.44 53.92 42.20 52.68 42.56 50.41C42.92 48.14 45.39 42.44 43.01 41.59Z" fill="url(#lgT2)"/><path d="M57.40 58.32C54.21 58.41 42.10 62.20 37.89 63.57C33.69 64.94 33.76 65.49 32.16 66.55C30.57 67.61 29.63 68.40 28.30 69.94C26.97 71.48 25.21 74.00 24.19 75.79C23.17 77.58 22.71 78.97 22.18 80.70C21.66 82.44 21.27 83.79 21.06 86.20C20.84 88.60 20.58 94.18 20.89 95.13C21.20 96.09 22.10 92.92 22.94 91.93C23.79 90.94 24.76 89.98 25.96 89.22C27.17 88.45 27.50 88.24 30.18 87.33C32.85 86.42 39.34 84.75 41.99 83.77C44.64 82.79 44.89 82.25 46.08 81.44C47.27 80.64 48.05 80.04 49.12 78.94C50.18 77.84 51.50 76.30 52.47 74.85C53.43 73.41 54.17 72.26 54.93 70.29C55.69 68.32 56.62 65.04 57.03 63.04C57.44 61.05 60.59 58.23 57.40 58.32Z" fill="url(#lgT3)"/></symbol></svg>
+<header>
+  <div class="lebar">
+    <div class="merek"><svg aria-hidden="true"><use href="#i-logo-t"/></svg><span aria-label="Famora">FΛMORΛ</span></div>
+    <h1>Pasang Famora untuk keluarga Anda</h1>
+    <p>Cukup sekali, sekitar 15 menit. Gratis, dan semua catatan tersimpan di akun Google Anda sendiri.</p>
+  </div>
+  <svg class="ombak" viewBox="0 0 400 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150C90 140 140 80 250 64C315 55 362 34 400 6V150Z" fill="url(#gwA)"/><path d="M120 150C215 138 275 104 400 86V150Z" fill="url(#gwB)"/></svg>
+</header>
+<main><div class="lebar">
+  <section class="siap">
+    <h2>Siapkan dulu</h2>
+    <ul>
+      <li><b>Laptop atau PC</b> dengan browser Chrome. Langkah 2 sulit dilakukan di HP.</li>
+      <li><b>Akun Google.</b> Kalau penyimpanannya hampir penuh, buat akun baru khusus Famora.</li>
+      <li><b>Telegram</b> di HP. Buka juga <a href="https://web.telegram.org" target="_blank" rel="noopener">Telegram Web</a> di laptop supaya mudah menyalin.</li>
+    </ul>
+  </section>
+
+  <ol class="langkah">
+    <li><span class="no" aria-hidden="true">1</span><div>
+      <h3>Salin Spreadsheet Famora</h3>
+      <p>Klik tombol ini, lalu klik <b>Buat salinan</b> <span class="en">(Make a copy)</span>. Salinannya langsung menjadi milik Anda.</p>
+      <a class="tbl" id="bSalin" target="_blank" rel="noopener" href="#">Salin ke Google Drive saya</a>
+      <div data-video="0"></div>
+    </div></li>
+
+    <li><span class="no" aria-hidden="true">2</span><div>
+      <h3>Aktifkan Famora</h3>
+      <p>Lakukan di Spreadsheet salinan Anda.</p>
+      <ol>
+        <li>Klik menu <b>Ekstensi → Apps Script</b> <span class="en">(Extensions → Apps Script)</span>. Tab baru akan terbuka.</li>
+        <li>Di kanan atas klik <b>Terapkan → Deployment baru</b> <span class="en">(Deploy → New deployment)</span>.</li>
+        <li>Kalau jenisnya belum dipilih, klik ikon gerigi lalu pilih <b>Aplikasi web</b> <span class="en">(Web app)</span>.</li>
+        <li>Pastikan isinya <b>Jalankan sebagai: Saya</b> <span class="en">(Me)</span> dan <b>Yang memiliki akses: Siapa saja</b> <span class="en">(Anyone)</span>.</li>
+        <li>Klik <b>Terapkan</b> <span class="en">(Deploy)</span>, lalu <b>Izinkan akses</b> <span class="en">(Authorize access)</span> dan pilih akun Anda.</li>
+        <li>Muncul tulisan bahwa Google belum memverifikasi aplikasi ini? Klik <b>Lanjutan</b> <span class="en">(Advanced)</span>, klik link <b>Buka …</b> di bawahnya, lalu <b>Izinkan</b> <span class="en">(Allow)</span>.</li>
+        <li>Klik alamat <b>Aplikasi web</b> yang muncul. Alamatnya berakhiran <b>/exec</b>.</li>
+      </ol>
+      <div class="kotak">Peringatan itu muncul karena skripnya belum diperiksa Google. Izin yang diminta berbunyi akses ke semua Spreadsheet Anda, tetapi Famora hanya memakai Spreadsheet ini. Lanjutkan hanya kalau Anda menerima link pemasangan ini dari orang yang Anda kenal.</div>
+      <div data-video="1"></div>
+    </div></li>
+
+    <li><span class="no" aria-hidden="true">3</span><div>
+      <h3>Isi kunci AI, bot, dan PIN</h3>
+      <p>Halaman Famora yang terbuka akan memandu Anda membuat kunci AI gratis dari Google dan bot Telegram. Tempel keduanya, buat PIN, lalu klik <b>Pasang Famora</b>.</p>
+      <p style="margin-top:10px">Lebih nyaman di HP? Kirim alamat /exec tadi ke HP Anda dan lanjutkan di sana.</p>
+      <div data-video="2"></div>
+    </div></li>
+
+    <li><span class="no" aria-hidden="true">4</span><div>
+      <h3>Masukkan bot ke grup keluarga</h3>
+      <p>Buat grup Telegram berisi Anda dan pasangan, lalu klik <b>Pilih grup Telegram</b> di halaman Famora. Setujui saat Telegram meminta bot menjadi admin.</p>
+      <p style="margin-top:10px">Bot akan menyapa di grup dan mengirim link aplikasi. Selesai.</p>
+      <div data-video="3"></div>
+    </div></li>
+  </ol>
+
+  <section class="tanya">
+    <h2>Kalau tersangkut</h2>
+    <details><summary>Alamat /exec meminta masuk akun Google</summary><p>Aksesnya belum terbuka. Di Apps Script buka Terapkan → Kelola deployment, klik ikon pensil, ubah "Yang memiliki akses" menjadi <b>Siapa saja</b>, lalu klik Terapkan. Alamatnya tetap sama.</p></details>
+    <details><summary>Bot diam saat dikirimi "makan siang 35rb"</summary><p>Pastikan bot sudah menjadi admin grup. Kalau masih diam, buka Spreadsheet Famora di laptop, lalu klik menu <b>Famora → Perbaiki sambungan</b>.</p></details>
+    <details><summary>Menu Famora tidak ada di Spreadsheet</summary><p>Tunggu beberapa detik setelah Spreadsheet terbuka, atau muat ulang halamannya. Menu itu muncul di sebelah menu Bantuan.</p></details>
+    <details><summary>Ingin mengganti PIN, kunci AI, bot, atau grup</summary><p>Buka lagi alamat /exec, masuk dengan PIN sekarang, lalu pilih yang ingin diubah. Lupa alamatnya? Di Apps Script buka Terapkan → Kelola deployment.</p></details>
+    <details><summary>Lupa link aplikasi</summary><p>Ketik <b>/web</b> di grup Telegram keluarga.</p></details>
+  </section>
+</div></main>
+<script>
+(function(){
+  var m=LINK_TEMPLATE.match(/\/spreadsheets\/d\/([\w-]{20,})/), b=document.getElementById('bSalin');
+  if(m) b.href='https://docs.google.com/spreadsheets/d/'+m[1]+'/copy';
+  else { b.removeAttribute('href'); b.className='tbl mati'; b.textContent='Link template belum diisi'; }
+  [].forEach.call(document.querySelectorAll('[data-video]'),function(d){ var f=VIDEO[Number(d.getAttribute('data-video'))]; if(!f) return;
+    var v=document.createElement('video'); v.src=f; v.controls=true; v.playsInline=true; v.preload='metadata'; d.appendChild(v); });
+})();
+</script>
+</body>
+</html>
